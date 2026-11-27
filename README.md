@@ -1,6 +1,6 @@
 # M10.2. JSX con React — Proyecto de Demostración para el Aula
 
-Proyecto educativo en **React 18 + Vite** diseñado para explicar paso a paso todas las características de **JSX (JavaScript XML)** directamente desde Visual Studio Code.
+Proyecto educativo en **React 18 + Vite** diseñado por jorge Fillol Iráculis para explicar paso a paso todas las características de **JSX (JavaScript XML)** directamente desde Visual Studio Code.
 
 ## Puesta en marcha rápida (3 pasos)
 
